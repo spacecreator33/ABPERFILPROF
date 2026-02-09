@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abraham Montelongo | Growth & Marketing</title>
+  <meta name="description" content="Abraham Montelongo – Project Manager, Growth Hacker y Estratega de Marketing Digital especializado en crecimiento, SEO, SEM y generación de demanda." />
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: #1f2933;
+      background: #f9fafb;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 720px;
+      margin: 0 auto;
+      opacity: 0.9;
+    }
+    section {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 60px 20px;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #0f172a;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #1e293b;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 28px;
+      background: #38bdf8;
+      color: #0f172a;
+      border-radius: 999px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Abraham Montelongo</h1>
+  <p>Project Manager · Growth Hacker · Estratega de Marketing Digital</p>
+  <p>Transformo ideas, marcas y proyectos en sistemas de crecimiento medible.</p>
+</header>
+
+<section>
+  <h2>Perfil Profesional</h2>
+  <p>
+    Estratega digital con enfoque creativo, analítico y experimental, especializado en marketing de crecimiento,
+    posicionamiento de marcas y generación de demanda. Fundador de <strong>Te lo Digo Bonito</strong>, un proyecto
+    enfocado en investigación de mercado, estrategias comerciales y transformación digital.
+  </p>
+  <p>
+    Mi trabajo se desarrolla en la intersección entre datos, narrativa de marca y comportamiento del consumidor,
+    diseñando estrategias que no solo convierten, sino que construyen relaciones y valor a largo plazo.
+  </p>
+</section>
+
+<section>
+  <h2>Lo que hago</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Growth Marketing</h3>
+      <p>Estrategias de crecimiento basadas en experimentación, datos y optimización continua.</p>
+    </div>
+    <div class="card">
+      <h3>SEO & SEM</h3>
+      <p>Posicionamiento orgánico y campañas pagadas orientadas a resultados medibles.</p>
+    </div>
+    <div class="card">
+      <h3>Publicidad Digital</h3>
+      <p>Google Ads, Meta Ads y funnels de adquisición enfocados en conversión.</p>
+    </div>
+    <div class="card">
+      <h3>Gestión de Proyectos</h3>
+      <p>Planeación, ejecución y seguimiento de proyectos digitales y equipos multidisciplinarios.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Experiencia</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>CEO & Estratega Digital</h3>
+      <p><strong>TeLoDigoBonito</strong> (2022 – 2025)</p>
+      <ul>
+        <li>Diseño de estrategias de crecimiento y generación de leads</li>
+        <li>SEO, SEM y campañas de publicidad digital</li>
+        <li>Gestión de proyectos y relación con clientes</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Especialista en Comunicación Interna</h3>
+      <p>Freelance (2022 – 2024)</p>
+      <ul>
+        <li>Optimización de procesos de comunicación organizacional</li>
+        <li>Narrativas corporativas y alineación estratégica</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Habilidades Clave</h2>
+  <div class="card">
+    <ul>
+      <li>Project Management</li>
+      <li>Growth Marketing & Generación de Demanda</li>
+      <li>SEO, SEM, Google Ads, Meta Ads</li>
+      <li>Investigación de Mercado</li>
+      <li>Storytelling y Dirección Creativa</li>
+      <li>Automatización de Marketing y CRM</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>¿Colaboramos?</h2>
+  <p>
+    Estoy abierto a colaborar con proyectos que busquen crecer de forma inteligente,
+    con propósito y visión de futuro.
+  </p>
+  <a class="cta" href="#">Conectar</a>
+</section>
+
+<footer>
+  <p>© 2026 Abraham Montelongo · Growth & Marketing</p>
+</footer>
+
+</body>
+</html>
